@@ -1,5 +1,3 @@
-import json
-
 from openai import OpenAI
 from openai.types.chat import ChatCompletionMessageParam
 from pydantic import BaseModel
